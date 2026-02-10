@@ -2,6 +2,8 @@
 
 A real-time computer vision layered parallax GUI effect based on your head movement. It uses your webcam to track face position, then shifts a multi-window interface and background at different rates to simulate depth, perspective, and floating UI panels.
 
+![Computer Vision Parallax GUI screenshot](assets/screenshot.png)
+
 Head-tracked parallax GUI demo:
 
 - Background image shifts opposite to head movement (X and Y) for depth illusion.
